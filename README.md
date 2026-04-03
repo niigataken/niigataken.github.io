@@ -1,0 +1,1 @@
+# niigataken.github.io
